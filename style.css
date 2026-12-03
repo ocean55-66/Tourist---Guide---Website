@@ -1,0 +1,459 @@
+/* ====== 1. CSS SELCTORS ====== */
+
+/* Universal Selector*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Element Selector */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333333;
+  background-color: #f4f7f6;
+}
+
+/* Grouping Selector*/
+h1,
+h2,
+h3,
+p {
+  margin-bottom: 15px;
+}
+
+/* id selector */
+#home {
+  background-color: #164e63;
+  color: white;
+}
+
+/* class selector */
+.tagline {
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+/* Descendant selector */
+nav ul {
+  list-style: none;
+}
+
+/* multiple class selctor */
+.button.primary-button {
+  background-color: #e67e22;
+  color: white;
+}
+/* ======== 2. CSS Colors ======== */
+
+/* Color Names */
+
+header {
+  background-color: darkslategray;
+}
+
+/* HEX Colors */
+h1 {
+  color: #ffffff;
+}
+/* RGB colors */
+h2 {
+  color: rgb(22, 78, 99);
+}
+
+/* RGBA COLORS */
+
+.hero {
+  background-color: rgba(22, 78, 99, 0.85);
+}
+
+/* HSLA COLORS*/
+.tips-section {
+  background-color: hsla(145, 40%, 85%, 0.9);
+}
+
+/* color */
+p {
+  color: #444444;
+}
+
+/* background color */
+footer {
+  background-color: #123b4a;
+}
+/* opacity */
+.destination-card img {
+  opacity: 0.9;
+}
+
+/* ======= 3, css background ===== */
+
+/* background */
+
+.hero {
+  background: #164d63;
+}
+
+/* background-color */
+.contact-section {
+  background-color: #e0f2fe;
+}
+
+/* background-image */
+#welcome {
+  background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+
+  /* background-repeat */
+  background-repeat: no-repeat;
+
+  /* background-position */
+  background-position: center;
+  /* background-size */
+  background-size: cover;
+  /* background-attachment */
+  background-attachment: fixed;
+}
+
+/* ===== 4. css text properties === */
+
+/* text-align */
+header,
+footer {
+  text-align: center;
+}
+
+/* text-decoration */
+a {
+  text-decoration: none;
+}
+
+/* text-transform */
+h2 {
+  text-transform: capitalize;
+}
+
+/* text-indent */
+.tips-section p {
+  text-indent: 20px;
+}
+
+/* text-shadow*/
+header h1 {
+  text-shadow: 2px 2px 4px black;
+}
+
+/* letter-spacing */
+header h1 {
+  letter-spacing: 3px;
+}
+
+/* line-height */
+p {
+  line-height: 1.7;
+}
+
+/* white-space */
+.destination-card h3 {
+  white-space: nowrap;
+}
+
+/* ====== 5. csss font properties ===== */
+
+/* font-family */
+body {
+  font-family: Arial, Helveticea, sans-serif;
+}
+
+/* font-size */
+h1 {
+  font-size: 36px;
+}
+
+/* font-weight*/
+h2 {
+  font-weight: bold;
+}
+
+/* font-style */
+.tagline {
+  font-style: italic;
+}
+
+/* font-variant */
+footer {
+  font-variant: small-caps;
+}
+
+/* font shorthand */
+.destination-card h3 {
+  font:
+    bold 22px Arial,
+    sans-serif;
+}
+
+/* ===== 6. css width and height ==== */
+
+.hero {
+  width: 100%;
+  height: 350px;
+  min-width: 300px;
+  max-width: 100%;
+  min-height: 300px;
+  max-height: 500px;
+}
+
+.destination-card {
+  width: 30%;
+  min-width: 250px;
+  max-width: 400px;
+}
+
+/* ===== 7. css borders=== */
+/* border */
+.destination-card {
+  border: 2px solid #cccccc;
+}
+
+/* border-width */
+.attraction-section {
+  border-width: 3px;
+}
+
+/* border-style */
+.attraction-section {
+  border-style: solid;
+}
+/* border-color */
+.attraction-section {
+  border-color: #164e63;
+}
+
+/* border-radius */
+.destination-card {
+  border-radius: 12px;
+}
+/* border-top */
+header {
+  border-top: 5px solid #e67e22;
+}
+/* border-bottom */
+.destination-section {
+  border-bottom: 3px solid #164e63;
+}
+
+/* border-left */
+.tips-section {
+  border-left: 5px solid #27ae60;
+}
+
+/* border-right */
+.contact-section {
+  border-right: 5px solid #e67e22;
+}
+
+/* === 8. css margins and padding ====*/
+
+/* margin */
+.destination-card {
+  margin: 15px;
+}
+/* margin-top */
+.hero {
+  margin-top: 10px;
+}
+
+/* margin-bottom */
+h2 {
+  margin-bottom: 20px;
+}
+
+/* marging-left */
+.attraction-list {
+  margin-left: 30px;
+}
+
+/* margin-right */
+.travel-items {
+  margin-right: 20px;
+}
+
+/* padding */
+header {
+  padding: 25px;
+}
+
+/* padding-top */
+.hero {
+  padding-top: 70px;
+}
+
+/* padding-bottom */
+.hero {
+  padding-bottom: 70;
+}
+
+/* padding-left */
+.tips-section {
+  padding-left: 30px;
+}
+
+/* padding-right */
+.tips-section {
+  padding-right: 30px;
+}
+
+/* =================================
+   11. CSS LISTS
+================================= */
+
+/* list-style */
+.navigation {
+  list-style: none;
+}
+
+/* list-style-type */
+.attraction-list {
+  list-style-type: square;
+}
+
+/* list-style-position */
+.travel-items {
+  list-style-position: inside;
+}
+
+/* list-style-image */
+.attraction-list {
+  list-style-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/OOjs_UI_icon_mapPin.svg/16px-OOjs_UI_icon_mapPin.svg.png");
+}
+
+/* =================================
+   12. CSS LINKS
+================================= */
+
+/* :link */
+a:link {
+  color: #087e8b;
+}
+
+/* :visited */
+a:visited {
+  color: #6c3483;
+}
+
+/* :hover */
+a:hover {
+  color: #e67e22;
+  text-decoration: underline;
+}
+
+/* :active */
+a:active {
+  color: red;
+}
+
+/* Link text-decoration */
+.navigation a {
+  text-decoration: none;
+}
+
+/* =================================
+   GENERAL PAGE LAYOUT
+================================= */
+
+header nav {
+  margin-top: 20px;
+}
+
+.navigation li {
+  margin: 10px;
+}
+
+.navigation a {
+  color: white;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.hero p {
+  color: white;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.destination-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.destination-card {
+  display: inline-block;
+  vertical-align: top;
+  background-color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.destination-card p {
+  color: #555555;
+}
+
+.destination-card a {
+  font-weight: bold;
+}
+
+.featured {
+  border: 3px solid #e67e22;
+}
+
+.attraction-section,
+.tips-section,
+.contact-section {
+  padding: 35px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.attraction-list li,
+.travel-items li {
+  padding: 8px;
+}
+
+.contact-button {
+  background-color: #164e63;
+  color: white;
+}
+
+footer {
+  color: white;
+  padding: 25px;
+}
+
+footer p {
+  color: white;
+}
+
+footer a {
+  color: white;
+}
